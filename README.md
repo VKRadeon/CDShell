@@ -57,8 +57,8 @@ cmd /c build.bat
 The script compiles every module, links `build\autorun.exe`, then copies
 `samples\autorun.ini` into `build\` so a manual run has a settings file. Set
 `MINGW_BIN` to the folder containing `gcc.exe` if MinGW-w64 is not on `PATH`;
-otherwise the script falls back to `C:\VSS\mingw64\bin` and
-`E:\Apps\Dev\VSS\mingw64\bin`.
+otherwise the script falls back to `VSS\mingw64\bin` and
+`VSS\mingw64\bin`.
 
 The top-level script builds only the shell; it runs no tests. The registry engine
 has its own self-test runner (56 cases against a sandbox key under
@@ -95,7 +95,6 @@ DLL must be present at build time (it is not needed at run time).
 | `archive_engine/` | RAR extraction: orchestration (`archive_engine.c`), UnRAR DLL bindings (`ae_rar.c`), embedded DLL payload (`ae_embedded.c`), helpers (`ae_util.c`) |
 | `c_registry_module/` | C11 `.reg` parser, merger, uninstaller and elevation helper (`--apply-reg`), plus a standalone self-test runner with its own `build.bat`/`Makefile` and `MODULE_CONTEXT.md` |
 | `shell_ui/` | `main.c` entry point and command line, `main_wnd.c` window/theme/list, `worker.c` install queue, `installer.c` + `installer_reg.c` install primitives, `uninstall.c`, `i18n.c`, `media.c`, `ui_image.c` |
-| `samples/` | example `autorun.ini` and a `Content` tree with an annotated game `.ini` |
 | `third_party/winrar/` | `UnRAR64.dll` and `unrar.h` used by the archive engine |
 | `CDSHELL_CONTEXT.md` | architecture notes and invariants for maintainers |
 
