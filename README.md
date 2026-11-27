@@ -91,7 +91,6 @@ DLL must be present at build time (it is not needed at run time).
 | `app.rc`, `resource.h`, `app.manifest`, `icon.ico` | resources: icon, version info, embedded `UnRAR64.dll`, Common Controls v6 and PerMonitorV2 manifest |
 | `common.h` | shared Win32/C11 includes used by every translation unit |
 | `build.bat` | MinGW-w64 build driver described above |
-| `.gitignore` | ignores `build/`, object files, libraries, executables, logs and the runtime `Content/` folder |
 | `shell_config/` | `autorun.ini` reader, `Content` tree, item scanner, metadata/cover lookup, installed detection |
 | `archive_engine/` | RAR extraction: orchestration (`archive_engine.c`), UnRAR DLL bindings (`ae_rar.c`), embedded DLL payload (`ae_embedded.c`), helpers (`ae_util.c`) |
 | `c_registry_module/` | C11 `.reg` parser, merger, uninstaller and elevation helper (`--apply-reg`), plus a standalone self-test runner with its own `build.bat`/`Makefile` and `MODULE_CONTEXT.md` |
