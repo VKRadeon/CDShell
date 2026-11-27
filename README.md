@@ -383,5 +383,4 @@ finishes (a crash can leave it in `%TEMP%`). Review the UnRAR license terms
 before redistributing the executable.
 
 Everything else in this repository is plain C11 on top of the Windows SDK; no
-other third-party libraries are required. The repository does not include a
-`LICENSE` file yet - add one before publishing if the code is meant to be reused.
+other third-party libraries are required.
